@@ -1,0 +1,16 @@
+# Node
+node_modules
+npm-debug.log*
+
+# Env
+.env
+
+# Build outputs
+dist
+build
+uploads
+backend/uploads
+logs
+
+# OS junk
+.DS_Store

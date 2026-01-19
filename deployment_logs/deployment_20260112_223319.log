@@ -1,0 +1,129 @@
+01/12/2026 22:34:06: Deployment started
+[2026-01-12 22:34:06] Verifying configuration...
+[2026-01-12 22:34:06] SUCCESS: Configuration verified
+[2026-01-12 22:34:06] Step 1: Building Docker images...
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 179B 0.0s done
+#1 DONE 0.4s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 ...
+System.Management.Automation.RemoteException
+#3 [auth] library/node:pull token for registry-1.docker.io
+#3 DONE 0.0s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 3.3s
+System.Management.Automation.RemoteException
+#4 [internal] load .dockerignore
+#4 transferring context: 2B 0.0s done
+#4 DONE 0.4s
+System.Management.Automation.RemoteException
+#5 [internal] load build context
+#5 transferring context: 213.99kB 0.2s done
+#5 DONE 1.0s
+System.Management.Automation.RemoteException
+#6 [1/5] FROM docker.io/library/node:20-alpine@sha256:658d0f63e501824d6c23e06d4bb95c71e7d704537c9d9272f488ac03a370d448
+#6 resolve docker.io/library/node:20-alpine@sha256:658d0f63e501824d6c23e06d4bb95c71e7d704537c9d9272f488ac03a370d448
+#6 resolve docker.io/library/node:20-alpine@sha256:658d0f63e501824d6c23e06d4bb95c71e7d704537c9d9272f488ac03a370d448 1.1s done
+#6 DONE 1.3s
+System.Management.Automation.RemoteException
+#7 [3/5] COPY package.json package-lock.json* ./
+#7 CACHED
+System.Management.Automation.RemoteException
+#8 [4/5] RUN npm install
+#8 CACHED
+System.Management.Automation.RemoteException
+#9 [2/5] WORKDIR /app
+#9 CACHED
+System.Management.Automation.RemoteException
+#10 [5/5] COPY . .
+#10 CACHED
+System.Management.Automation.RemoteException
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.1s done
+#11 exporting manifest sha256:2be7caf07a82ae28bc5515f41afbdb3e613fd9052ac33b4515fc7d46691ea78a
+#11 exporting manifest sha256:2be7caf07a82ae28bc5515f41afbdb3e613fd9052ac33b4515fc7d46691ea78a 0.6s done
+#11 exporting config sha256:4d8014218fd45217b9dfd71a0957d36c36d59cea6c3aba1977bef9ec6d636a48
+#11 exporting config sha256:4d8014218fd45217b9dfd71a0957d36c36d59cea6c3aba1977bef9ec6d636a48 0.6s done
+#11 exporting attestation manifest sha256:5b8366fa8cfbb5c88effe2a1debc7509b479ca6a2f74e355eac4f5fbce3a409d
+#11 exporting attestation manifest sha256:5b8366fa8cfbb5c88effe2a1debc7509b479ca6a2f74e355eac4f5fbce3a409d 1.1s done
+#11 exporting manifest list sha256:f37170a9091dbedcf8b0c64e7f9a1d751ac6001da9f2334a5d16b4c03f829695
+#11 exporting manifest list sha256:f37170a9091dbedcf8b0c64e7f9a1d751ac6001da9f2334a5d16b4c03f829695 0.6s done
+#11 naming to docker.io/library/event-portal:latest-backend
+#11 naming to docker.io/library/event-portal:latest-backend 0.1s done
+#11 unpacking to docker.io/library/event-portal:latest-backend
+#11 unpacking to docker.io/library/event-portal:latest-backend 0.2s done
+#11 DONE 3.9s
+System.Management.Automation.RemoteException
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/uedjogo7ars0u8ww23tubtz8c
+#0 building with "desktop-linux" instance using docker driver
+System.Management.Automation.RemoteException
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 179B 0.2s done
+#1 DONE 0.7s
+System.Management.Automation.RemoteException
+#2 [internal] load metadata for docker.io/library/node:20-alpine
+#2 DONE 1.8s
+System.Management.Automation.RemoteException
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B done
+#3 DONE 0.7s
+System.Management.Automation.RemoteException
+#4 [internal] load build context
+#4 DONE 0.0s
+System.Management.Automation.RemoteException
+#5 [1/5] FROM docker.io/library/node:20-alpine@sha256:658d0f63e501824d6c23e06d4bb95c71e7d704537c9d9272f488ac03a370d448
+#5 resolve docker.io/library/node:20-alpine@sha256:658d0f63e501824d6c23e06d4bb95c71e7d704537c9d9272f488ac03a370d448
+#5 ...
+System.Management.Automation.RemoteException
+#4 [internal] load build context
+#4 transferring context: 24.15kB 0.0s done
+#4 DONE 0.9s
+System.Management.Automation.RemoteException
+#5 [1/5] FROM docker.io/library/node:20-alpine@sha256:658d0f63e501824d6c23e06d4bb95c71e7d704537c9d9272f488ac03a370d448
+#5 resolve docker.io/library/node:20-alpine@sha256:658d0f63e501824d6c23e06d4bb95c71e7d704537c9d9272f488ac03a370d448 1.3s done
+#5 DONE 1.5s
+System.Management.Automation.RemoteException
+#6 [2/5] WORKDIR /app
+#6 CACHED
+System.Management.Automation.RemoteException
+#7 [3/5] COPY package.json package-lock.json* ./
+#7 CACHED
+System.Management.Automation.RemoteException
+#8 [4/5] RUN npm install
+#8 CACHED
+System.Management.Automation.RemoteException
+#9 [5/5] COPY . .
+#9 CACHED
+System.Management.Automation.RemoteException
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers done
+#10 exporting manifest sha256:04a1c623202bd81cb266deae0a2077f546c7f07cb6093fb3cf75b932594141f0
+#10 exporting manifest sha256:04a1c623202bd81cb266deae0a2077f546c7f07cb6093fb3cf75b932594141f0 0.6s done
+#10 exporting config sha256:1092d475cae9a65db132419df4ce89d6b453f7944b1f1ea75cb6249bd7bb2524
+#10 exporting config sha256:1092d475cae9a65db132419df4ce89d6b453f7944b1f1ea75cb6249bd7bb2524 0.5s done
+#10 exporting attestation manifest sha256:159468dfa66a56e3cc016f33dabeaae17ecaa47b6ea61fd332406c4782ce29c6
+#10 exporting attestation manifest sha256:159468dfa66a56e3cc016f33dabeaae17ecaa47b6ea61fd332406c4782ce29c6 1.1s done
+#10 exporting manifest list sha256:59ea637f74d029351ff575dbe8682f2a768e72cad89541d2d851766156082aa8
+#10 exporting manifest list sha256:59ea637f74d029351ff575dbe8682f2a768e72cad89541d2d851766156082aa8 0.6s done
+#10 naming to docker.io/library/event-portal:latest-frontend
+#10 naming to docker.io/library/event-portal:latest-frontend 0.1s done
+#10 unpacking to docker.io/library/event-portal:latest-frontend 0.1s done
+#10 DONE 3.7s
+System.Management.Automation.RemoteException
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/zlq8my79x8kxo76nw7n6qp7mm
+[2026-01-12 22:34:35] SUCCESS: Docker images built successfully
+[2026-01-12 22:34:35] Creating docker-compose.vps.yml...
+[2026-01-12 22:34:35] SUCCESS: docker-compose.vps.yml created
+[2026-01-12 22:34:35] Creating .env.production...
+[2026-01-12 22:34:35] .env.production created
+[2026-01-12 22:34:35] Creating deploy-vps.sh...
+[2026-01-12 22:34:35] deploy-vps.sh created
+[2026-01-12 22:34:35] SUCCESS: All configuration files created successfully

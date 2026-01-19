@@ -1,0 +1,8 @@
+ALTER TABLE people
+  ADD COLUMN IF NOT EXISTS participation_confirmed BOOLEAN NOT NULL DEFAULT FALSE,
+  ADD COLUMN IF NOT EXISTS participation_confirmed_at TIMESTAMPTZ;
+
+ALTER TABLE logistics
+  ADD COLUMN IF NOT EXISTS stay_status TEXT NOT NULL DEFAULT 'pending',
+  ADD COLUMN IF NOT EXISTS flight_status TEXT NOT NULL DEFAULT 'pending',
+  ADD COLUMN IF NOT EXISTS cab_status TEXT NOT NULL DEFAULT 'pending';

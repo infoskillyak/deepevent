@@ -1,0 +1,81 @@
+# Event Portal - Docker Compose Configuration
+# Optimized for Nginx Proxy Manager setup
+
+version: '3.8'
+
+services:
+  event-portal-app-db:
+    image: postgres:16
+    container_name: event-portal-app-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: event_portal
+      POSTGRES_USER: event_portal
+      POSTGRES_PASSWORD: U243vV4ZB-Tn
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8"
+    volumes:
+      - event-portal_db_data:/var/lib/postgresql/data
+    networks:
+      - event-portal_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U event_portal"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    labels:
+      - "com.example.description=Event Portal Database"
+
+  event-portal-app-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: event-portal-app-backend
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: 3001
+      DATABASE_URL: postgresql://event_portal:U243vV4ZB-Tn@event-portal-app-db:5432/event_portal
+      APP_TIMEZONE: Asia/Kolkata
+      APP_PUBLIC_URL: https://event.skillyak.com
+      ADMIN_SEED_EMAIL: admin@event.skillyak.com
+      ADMIN_SEED_USERNAME: admin
+      ADMIN_SEED_PASSWORD: Login@2026#
+      SMTP_FROM_EMAIL: 
+      SMTP_HOST: 
+      SMTP_PORT: 
+      SMTP_USER: 
+      SMTP_PASSWORD: 
+    depends_on:
+      event-portal-app-db:
+        condition: service_healthy
+    networks:
+      - event-portal_network
+      - npm_net
+    labels:
+      - "com.example.description=Event Portal Backend API"
+
+  event-portal-app-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: event-portal-app-frontend
+    restart: unless-stopped
+    environment:
+      VITE_API_BASE_URL: https://event.skillyak.com/api
+    depends_on:
+      - event-portal-app-backend
+    networks:
+      - event-portal_network
+      - npm_net
+    labels:
+      - "com.example.description=Event Portal Frontend"
+
+networks:
+  event-portal_network:
+    driver: bridge
+  npm_net:
+    external: true
+
+volumes:
+  event-portal_db_data:
+    driver: local
